@@ -1,0 +1,1647 @@
+{
+  "items": [
+    {
+      "apiName": "DA_AdaptiveHelm",
+      "name": "적응형 투구",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/AdaptiveHelm_1693209131-6665_tank_t4_jakshotheprotean.png",
+      "composition": [
+        "DA_Component_NegatronCloak",
+        "DA_Component_TearOfTheGoddess"
+      ]
+    },
+    {
+      "apiName": "DA_JeweledGauntlet",
+      "name": "보석 건틀릿",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/ArcaneGauntlet_1710227032-jeweled_guantlet.png",
+      "composition": [
+        "DA_Component_NeedlesslyLargeRod",
+        "DA_Component_SparringGloves"
+      ]
+    },
+    {
+      "apiName": "DA_Component_BFSword",
+      "name": "B.F. 대검",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/BFSword_1658364277-1038.png",
+      "composition": []
+    },
+    {
+      "apiName": "DA_Bloodthirster",
+      "name": "피바라기",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/Bloodthirster_1710231772-bloodthirster.png",
+      "composition": [
+        "DA_Component_BFSword",
+        "DA_Component_NegatronCloak"
+      ]
+    },
+    {
+      "apiName": "DA_BlueBuff",
+      "name": "푸른 파수꾼",
+      "icon": "https://cdn.lolchess.gg/images/tft/item/BlueBuff.png",
+      "composition": [
+        "DA_Component_TearOfTheGoddess",
+        "DA_Component_TearOfTheGoddess"
+      ]
+    },
+    {
+      "apiName": "DA_BrambleVest",
+      "name": "덤불 조끼",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/BrambleVest_1640058438.png",
+      "composition": [
+        "DA_Component_ChainVest",
+        "DA_Component_ChainVest"
+      ]
+    },
+    {
+      "apiName": "DA_Component_ChainVest",
+      "name": "쇠사슬 조끼",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/ChainVest_1640058945.png",
+      "composition": []
+    },
+    {
+      "apiName": "DA_Crownguard",
+      "name": "크라운가드",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/Crownguard_1710227947-crownguard.png",
+      "composition": [
+        "DA_Component_ChainVest",
+        "DA_Component_NeedlesslyLargeRod"
+      ]
+    },
+    {
+      "apiName": "DA_DragonsClaw",
+      "name": "용의 발톱",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/DragonsClaw_1640058416.png",
+      "composition": [
+        "DA_Component_NegatronCloak",
+        "DA_Component_NegatronCloak"
+      ]
+    },
+    {
+      "apiName": "DA_Evenshroud",
+      "name": "저녁갑주",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/Evenshroud_1693041191-3001_support_lunari.png",
+      "composition": [
+        "DA_Component_GiantsBelt",
+        "DA_Component_NegatronCloak"
+      ]
+    },
+    {
+      "apiName": "DA_ProtectorsVow",
+      "name": "수호자의 맹세",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/Fimbulwinter_1660869394-3119_wintersapproach.png",
+      "composition": [
+        "DA_Component_ChainVest",
+        "DA_Component_TearOfTheGoddess"
+      ]
+    },
+    {
+      "apiName": "DA_TacticiansCrown",
+      "name": "전략가의 왕관",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/ForceofNature_1726200222-tacticians_crown.png",
+      "composition": [
+        "DA_Component_Spatula",
+        "DA_Component_Spatula"
+      ]
+    },
+    {
+      "apiName": "DA_Component_FryingPan",
+      "name": "프라이팬",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/FryingPan_1724990105-frying_pan.png",
+      "composition": []
+    },
+    {
+      "apiName": "DA_Component_GiantsBelt",
+      "name": "거인의 허리띠",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/GiantsBelt_1658368751-1011.png",
+      "composition": []
+    },
+    {
+      "apiName": "DA_GiantSlayer",
+      "name": "거인 학살자",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/GiantSlayer_1670462997-giant_slayer.png",
+      "composition": [
+        "DA_Component_BFSword",
+        "DA_Component_RecurveBow"
+      ]
+    },
+    {
+      "apiName": "DA_StrikersFlail",
+      "name": "타격대의 철퇴",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/Guardbreaker_1710231640-stridebreaker.png",
+      "composition": [
+        "DA_Component_GiantsBelt",
+        "DA_Component_SparringGloves"
+      ]
+    },
+    {
+      "apiName": "DA_EdgeOfNight",
+      "name": "밤의 끝자락",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/GuardianAngel_1643780049.png",
+      "composition": [
+        "DA_Component_BFSword",
+        "DA_Component_ChainVest"
+      ]
+    },
+    {
+      "apiName": "DA_GuinsoosRageblade",
+      "name": "구인수의 격노검",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/GuinsoosRageblade_1710231593-guinsoos_rageblade.png",
+      "composition": [
+        "DA_Component_NeedlesslyLargeRod",
+        "DA_Component_RecurveBow"
+      ]
+    },
+    {
+      "apiName": "DA_HandOfJustice",
+      "name": "정의의 손길",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/HandofJustice_1710227464-hand_of_justice.png",
+      "composition": [
+        "DA_Component_SparringGloves",
+        "DA_Component_TearOfTheGoddess"
+      ]
+    },
+    {
+      "apiName": "DA_HextechGunblade",
+      "name": "마법공학 총검",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/HextechGunblade_1640058876.png",
+      "composition": [
+        "DA_Component_BFSword",
+        "DA_Component_NeedlesslyLargeRod"
+      ]
+    },
+    {
+      "apiName": "DA_InfinityEdge",
+      "name": "무한의 대검",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/InfinityEdge_1710231787-infinity_edge.png",
+      "composition": [
+        "DA_Component_BFSword",
+        "DA_Component_SparringGloves"
+      ]
+    },
+    {
+      "apiName": "DA_IonicSpark",
+      "name": "이온 충격기",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/IonicSpark_1640059091.png",
+      "composition": [
+        "DA_Component_NeedlesslyLargeRod",
+        "DA_Component_NegatronCloak"
+      ]
+    },
+    {
+      "apiName": "DA_GargoyleStoneplate",
+      "name": "가고일 돌갑옷",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/IronWill_AnyIyxtEcc5fby5mgL1NNIwzm76wiG0yxwcPQ7nj.png",
+      "composition": [
+        "DA_Component_ChainVest",
+        "DA_Component_NegatronCloak"
+      ]
+    },
+    {
+      "apiName": "DA_LastWhisper",
+      "name": "최후의 속삭임",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/LastWhisper_1710227918-last_whisper.png",
+      "composition": [
+        "DA_Component_RecurveBow",
+        "DA_Component_SparringGloves"
+      ]
+    },
+    {
+      "apiName": "DA_Deathblade",
+      "name": "죽음의 검",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/LordsEdge_1710227794-death_blade.png",
+      "composition": [
+        "DA_Component_BFSword",
+        "DA_Component_BFSword"
+      ]
+    },
+    {
+      "apiName": "DA_ArchangelsStaff",
+      "name": "대천사의 지팡이",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/LudensEcho_1667202278-archangel_staff.png",
+      "composition": [
+        "DA_Component_NeedlesslyLargeRod",
+        "DA_Component_TearOfTheGoddess"
+      ]
+    },
+    {
+      "apiName": "DA_Morellonomicon",
+      "name": "모렐로노미콘",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/Morellonomicon_1710231609-morellonomicon.png",
+      "composition": [
+        "DA_Component_GiantsBelt",
+        "DA_Component_NeedlesslyLargeRod"
+      ]
+    },
+    {
+      "apiName": "DA_NashorsTooth",
+      "name": "내셔의 이빨",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/NashorsTooth_1693041452-3115_mage_t3_nashorstooth.png",
+      "composition": [
+        "DA_Component_GiantsBelt",
+        "DA_Component_RecurveBow"
+      ]
+    },
+    {
+      "apiName": "DA_Component_NeedlesslyLargeRod",
+      "name": "쓸데없이 큰 지팡이",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/NeedlesslyLargeRod_1640059008.png",
+      "composition": []
+    },
+    {
+      "apiName": "DA_Component_NegatronCloak",
+      "name": "음전자 망토",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/NegatronCloak_1640059073.png",
+      "composition": []
+    },
+    {
+      "apiName": "DA_Quicksilver",
+      "name": "수은",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/Quicksilver_1710231779-quicksilver.png",
+      "composition": [
+        "DA_Component_NegatronCloak",
+        "DA_Component_SparringGloves"
+      ]
+    },
+    {
+      "apiName": "DA_RabadonsDeathcap",
+      "name": "라바돈의 죽음모자",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/RabadonsDeathcap_1658368695-3089.png",
+      "composition": [
+        "DA_Component_NeedlesslyLargeRod",
+        "DA_Component_NeedlesslyLargeRod"
+      ]
+    },
+    {
+      "apiName": "DA_Component_RecurveBow",
+      "name": "곡궁",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/RecurveBow_1640058784.png",
+      "composition": []
+    },
+    {
+      "apiName": "DA_RedBuff",
+      "name": "붉은 덩굴정령",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/RedBuffItem_1700526699-redbuff.png",
+      "composition": [
+        "DA_Component_RecurveBow",
+        "DA_Component_RecurveBow"
+      ]
+    },
+    {
+      "apiName": "DA_SpiritVisage",
+      "name": "정령의 형상",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/Redemption_1748475217-5e0668acd02f73dfc316d1e02d2286f37149da08-512x512.png",
+      "composition": [
+        "DA_Component_GiantsBelt",
+        "DA_Component_TearOfTheGoddess"
+      ]
+    },
+    {
+      "apiName": "DA_KrakensFury",
+      "name": "크라켄의 분노",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/RunaansHurricane_1748474476-54e36c2efc36a585799d963fccb76e10f8d51da6-512x512.png",
+      "composition": [
+        "DA_Component_NegatronCloak",
+        "DA_Component_RecurveBow"
+      ]
+    },
+    {
+      "apiName": "DA_Component_SparringGloves",
+      "name": "연습용 장갑",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/SparringGloves_1640059055.png",
+      "composition": []
+    },
+    {
+      "apiName": "DA_Component_Spatula",
+      "name": "뒤집개",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/Spatula_1658364227-4403.png",
+      "composition": []
+    },
+    {
+      "apiName": "DA_SpearOfShojin",
+      "name": "쇼진의 창",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/SpearofShojin_1669258937-spear_of_shojin.png",
+      "composition": [
+        "DA_Component_BFSword",
+        "DA_Component_TearOfTheGoddess"
+      ]
+    },
+    {
+      "apiName": "DA_SteadfastHeart",
+      "name": "굳건한 심장",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/SteadfastHeart_1699383455-3084_tank_t4_heartsteel.png",
+      "composition": [
+        "DA_Component_ChainVest",
+        "DA_Component_SparringGloves"
+      ]
+    },
+    {
+      "apiName": "DA_SteraksGage",
+      "name": "스테락의 도전",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/SteraksGage_1693041113-3053_steraks_gage.png",
+      "composition": [
+        "DA_Component_BFSword",
+        "DA_Component_GiantsBelt"
+      ]
+    },
+    {
+      "apiName": "DA_SunfireCape",
+      "name": "태양불꽃 망토",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/SunfireCape_1640059158.png",
+      "composition": [
+        "DA_Component_ChainVest",
+        "DA_Component_GiantsBelt"
+      ]
+    },
+    {
+      "apiName": "DA_TacticiansCape",
+      "name": "전략가의 망토",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/TacticiansCape_1724990309-tacticians_ring.png",
+      "composition": [
+        "DA_Component_FryingPan",
+        "DA_Component_Spatula"
+      ]
+    },
+    {
+      "apiName": "DA_TacticiansShield",
+      "name": "전략가의 방패",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/TacticiansShield_1724990428-tacticians_scepter.png",
+      "composition": [
+        "DA_Component_FryingPan",
+        "DA_Component_FryingPan"
+      ]
+    },
+    {
+      "apiName": "DA_Component_TearOfTheGoddess",
+      "name": "여신의 눈물",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/Tearofthegoddess_1640059037.png",
+      "composition": []
+    },
+    {
+      "apiName": "DA_ThiefsGloves",
+      "name": "도적의 장갑",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/ThiefsGloves_9PTkdu1Iyw6L1voQbNlsP5U74TzF7suIeq5RQjbh.png",
+      "composition": [
+        "DA_Component_SparringGloves",
+        "DA_Component_SparringGloves"
+      ]
+    },
+    {
+      "apiName": "DA_TitansResolve",
+      "name": "거인의 결의",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/TitansResolve_1640058512.png",
+      "composition": [
+        "DA_Component_ChainVest",
+        "DA_Component_RecurveBow"
+      ]
+    },
+    {
+      "apiName": "DA_VoidStaff",
+      "name": "공허의 지팡이",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/VoidStaff_1747207480-6f3e0c3861b876d768c4f9b501fbaabc585c3bc3-512x512.png",
+      "composition": [
+        "DA_Component_RecurveBow",
+        "DA_Component_TearOfTheGoddess"
+      ]
+    },
+    {
+      "apiName": "DA_WarmogsArmor",
+      "name": "워모그의 갑옷",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/WarmogsArmor_1710228144-warmogs_armor.png",
+      "composition": [
+        "DA_Component_GiantsBelt",
+        "DA_Component_GiantsBelt"
+      ]
+    },
+    {
+      "apiName": "DA_Oceansong19_Emblem",
+      "name": "비치 팝 상징",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/BeachPopEmblem_1794986789-T_Oceansong19_Emblem.jpg",
+      "composition": [
+        "DA_Component_Spatula",
+        "DA_Component_TearOfTheGoddess"
+      ]
+    },
+    {
+      "apiName": "DA_Heartsteel19_Emblem",
+      "name": "HEARTSTEEL 상징",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/HeartsteelEmblem_1794986820-T_Heartsteel19_Emblem.jpg",
+      "composition": [
+        "DA_Component_ChainVest",
+        "DA_Component_Spatula"
+      ]
+    },
+    {
+      "apiName": "DA_Pentakill19_Emblem",
+      "name": "펜타킬 상징",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/PentakillEmblem_1794986860-T_Pentakill_Emblem.jpg",
+      "composition": [
+        "DA_Component_BFSword",
+        "DA_Component_Spatula"
+      ]
+    },
+    {
+      "apiName": "DA_Heavenscale19_DangerousItem",
+      "name": "야수의 두루마리",
+      "icon": "https://cdn.lolchess.gg/upload/images/items/Heavenscale19DangerousItem_1794996450-T_Guofeng19_BeastScroll_ItemIcon.jpg",
+      "composition": []
+    }
+  ],
+  "setData": [
+    {
+      "mutator": "TFTSet19",
+      "name": "Set19",
+      "number": 19,
+      "champions": [
+        {
+          "apiName": "DA_19_Ahri",
+          "name": "아리",
+          "displayName": "아리",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Ahri_1794577294-ahri.jpg",
+          "cost": 4,
+          "traits": [
+            "안무가",
+            "K/DA"
+          ],
+          "nameEn": "Ahri"
+        },
+        {
+          "apiName": "DA_Akali_TrueDamage19",
+          "name": "아칼리",
+          "displayName": "아칼리",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Akali_1794577301-akali-truedamage.jpg",
+          "cost": 5,
+          "traits": [
+            "프리스타일",
+            "True Damage"
+          ],
+          "nameEn": "Akali"
+        },
+        {
+          "apiName": "DA_AkaliKDA19",
+          "name": "아칼리",
+          "displayName": "아칼리",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/AkaliAP_1794577306-akali-kda.jpg",
+          "cost": 5,
+          "traits": [
+            "K/DA"
+          ],
+          "nameEn": "AkaliAP"
+        },
+        {
+          "apiName": "DA_Alistar19",
+          "name": "알리스타",
+          "displayName": "알리스타",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Alistar_1794577318-alistar.jpg",
+          "cost": 4,
+          "traits": [
+            "컨트리"
+          ],
+          "nameEn": "Alistar"
+        },
+        {
+          "apiName": "DA_Alune19",
+          "name": "알룬",
+          "displayName": "알룬",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Alune_1794577323-alune.jpg",
+          "cost": 4,
+          "traits": [
+            "HEARTSTEEL",
+            "매니저",
+            "신동"
+          ],
+          "nameEn": "Alune"
+        },
+        {
+          "apiName": "DA_Amumu19",
+          "name": "아무무",
+          "displayName": "아무무",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Amumu_1794577327-amumu.jpg",
+          "cost": 3,
+          "traits": [
+            "이모코어"
+          ],
+          "nameEn": "Amumu"
+        },
+        {
+          "apiName": "DA_Annie19",
+          "name": "애니",
+          "displayName": "애니",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Annie_1794577331-annie.jpg",
+          "cost": 2,
+          "traits": [
+            "비전 마법사",
+            "Ionic Spark",
+            "전쟁기계"
+          ],
+          "nameEn": "Annie"
+        },
+        {
+          "apiName": "DA_Aphelios19",
+          "name": "아펠리오스",
+          "displayName": "아펠리오스",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Aphelios_1794577335-aphelios.jpg",
+          "cost": 5,
+          "traits": [
+            "HEARTSTEEL"
+          ],
+          "nameEn": "Aphelios"
+        },
+        {
+          "apiName": "DA_Ashe19",
+          "name": "애쉬",
+          "displayName": "애쉬",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Ashe_1794577340-ashe.jpg",
+          "cost": 2,
+          "traits": [
+            "비치 팝",
+            "신속타격대"
+          ],
+          "nameEn": "Ashe"
+        },
+        {
+          "apiName": "DA_Aurora19",
+          "name": "오로라",
+          "displayName": "오로라",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Aurora_1794577345-aurora.jpg",
+          "cost": 4,
+          "traits": [
+            "Ionic Spark",
+            "무법자"
+          ],
+          "nameEn": "Aurora"
+        },
+        {
+          "apiName": "DA_Bard19",
+          "name": "바드",
+          "displayName": "바드",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Bard_1794577349-bard.jpg",
+          "cost": 3,
+          "traits": [
+            "재즈",
+            "신속타격대"
+          ],
+          "nameEn": "Bard"
+        },
+        {
+          "apiName": "DA_BaronNashor19",
+          "name": "내셔 남작",
+          "displayName": "내셔 남작",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/BaronNashor_1794577353-baron.jpg",
+          "cost": 7,
+          "traits": [
+            "원 몬스터 밴드"
+          ],
+          "nameEn": "BaronNashor"
+        },
+        {
+          "apiName": "DA_Braum19",
+          "name": "브라움",
+          "displayName": "브라움",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Braum_1794577357-braum.jpg",
+          "cost": 3,
+          "traits": [
+            "일류 비트",
+            "전쟁기계"
+          ],
+          "nameEn": "Braum"
+        },
+        {
+          "apiName": "DA_Briar19",
+          "name": "브라이어",
+          "displayName": "브라이어",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Briar_1794577361-briar.jpg",
+          "cost": 3,
+          "traits": [
+            "Ionic Spark",
+            "학살자"
+          ],
+          "nameEn": "Briar"
+        },
+        {
+          "apiName": "DA_Camille19",
+          "name": "카밀",
+          "displayName": "카밀",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Camille_1794577365-camille.jpg",
+          "cost": 2,
+          "traits": [
+            "락",
+            "학살자"
+          ],
+          "nameEn": "Camille"
+        },
+        {
+          "apiName": "DA_Draven19",
+          "name": "드레이븐",
+          "displayName": "드레이븐",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Draven_1794577375-draven.jpg",
+          "cost": 3,
+          "traits": [
+            "일류 비트",
+            "재주꾼"
+          ],
+          "nameEn": "Draven"
+        },
+        {
+          "apiName": "DA_DrMundo19",
+          "name": "문도 박사",
+          "displayName": "문도 박사",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/DrMundo_1794577370-drmundo.jpg",
+          "cost": 5,
+          "traits": [
+            "매니저",
+            "음반계 거물"
+          ],
+          "nameEn": "DrMundo"
+        },
+        {
+          "apiName": "DA_Ekko19",
+          "name": "에코",
+          "displayName": "에코",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Ekko_1794577381-ekko.jpg",
+          "cost": 3,
+          "traits": [
+            "전쟁기계",
+            "신동",
+            "True Damage"
+          ],
+          "nameEn": "Ekko"
+        },
+        {
+          "apiName": "DA_Elise19",
+          "name": "엘리스",
+          "displayName": "엘리스",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Elise_1794577385-elise.jpg",
+          "cost": 1,
+          "traits": [
+            "프론트맨",
+            "Ionic Spark"
+          ],
+          "nameEn": "Elise"
+        },
+        {
+          "apiName": "DA_Evelynn19",
+          "name": "이블린",
+          "displayName": "이블린",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Evelynn_1794577389-evelynn.jpg",
+          "cost": 3,
+          "traits": [
+            "K/DA",
+            "무법자"
+          ],
+          "nameEn": "Evelynn"
+        },
+        {
+          "apiName": "DA_Ezreal19",
+          "name": "이즈리얼",
+          "displayName": "이즈리얼",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Ezreal_1794577393-ezreal.jpg",
+          "cost": 2,
+          "traits": [
+            "앙코르",
+            "HEARTSTEEL"
+          ],
+          "nameEn": "Ezreal"
+        },
+        {
+          "apiName": "DA_Galio19",
+          "name": "갈리오",
+          "displayName": "갈리오",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Galio_1794577397-galio.jpg",
+          "cost": 3,
+          "traits": [
+            "프론트맨",
+            "재즈"
+          ],
+          "nameEn": "Galio"
+        },
+        {
+          "apiName": "DA_Garen19",
+          "name": "가렌",
+          "displayName": "가렌",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Garen_1794577401-garen.jpg",
+          "cost": 4,
+          "traits": [
+            "안무가",
+            "신스웨이브"
+          ],
+          "nameEn": "Garen"
+        },
+        {
+          "apiName": "DA_Gnar19",
+          "name": "나르",
+          "displayName": "나르",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Gnar_1794577405-gnar.jpg",
+          "cost": 1,
+          "traits": [
+            "펜타킬",
+            "재주꾼"
+          ],
+          "nameEn": "Gnar"
+        },
+        {
+          "apiName": "DA_Gragas19",
+          "name": "그라가스",
+          "displayName": "그라가스",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Gragas_1794577410-gragas.jpg",
+          "cost": 2,
+          "traits": [
+            "전쟁기계",
+            "K/DA"
+          ],
+          "nameEn": "Gragas"
+        },
+        {
+          "apiName": "DA_Graves19",
+          "name": "그레이브즈",
+          "displayName": "그레이브즈",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Graves_1794577415-graves.jpg",
+          "cost": 4,
+          "traits": [
+            "비치 팝",
+            "무법자"
+          ],
+          "nameEn": "Graves"
+        },
+        {
+          "apiName": "DA_Gwen19",
+          "name": "그웬",
+          "displayName": "그웬",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Gwen_1794577419-gwen.jpg",
+          "cost": 5,
+          "traits": [
+            "Ionic Spark",
+            "선율의 심장"
+          ],
+          "nameEn": "Gwen"
+        },
+        {
+          "apiName": "DA_Illaoi19",
+          "name": "일라오이",
+          "displayName": "일라오이",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Illaoi_1794577433-illaoi.jpg",
+          "cost": 2,
+          "traits": [
+            "프론트맨",
+            "일류 비트"
+          ],
+          "nameEn": "Illaoi"
+        },
+        {
+          "apiName": "TFT19_Demonvision_InfernalIdol",
+          "name": "지옥의 우상",
+          "displayName": "지옥의 우상",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/InfernalIdol_1794993770-T_Set19_Aatrox.jpg",
+          "cost": 0,
+          "traits": [],
+          "nameEn": "InfernalIdol"
+        },
+        {
+          "apiName": "DA_Janna19",
+          "name": "잔나",
+          "displayName": "잔나",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Janna_1794577437-janna.jpg",
+          "cost": 5,
+          "traits": [
+            "고풍",
+            "신동",
+            "바람의 축복"
+          ],
+          "nameEn": "Janna"
+        },
+        {
+          "apiName": "DA_Jax19",
+          "name": "잭스",
+          "displayName": "잭스",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Jax_1794577460-jax.jpg",
+          "cost": 2,
+          "traits": [
+            "경호대",
+            "EDM",
+            "신속타격대"
+          ],
+          "nameEn": "Jax"
+        },
+        {
+          "apiName": "DA_Jhin19",
+          "name": "진",
+          "displayName": "진",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Jhin_1794577463-jhin.jpg",
+          "cost": 4,
+          "traits": [
+            "클래식",
+            "앙코르"
+          ],
+          "nameEn": "Jhin"
+        },
+        {
+          "apiName": "DA_Jinx19",
+          "name": "징크스",
+          "displayName": "징크스",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Jinx_1794577467-jinx.jpg",
+          "cost": 4,
+          "traits": [
+            "스타 제조기",
+            "Ionic Spark"
+          ],
+          "nameEn": "Jinx"
+        },
+        {
+          "apiName": "DA_Kaisa19",
+          "name": "카이사",
+          "displayName": "카이사",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/KaiSa_1794577482-kaisa.jpg",
+          "cost": 3,
+          "traits": [
+            "K/DA",
+            "재주꾼"
+          ],
+          "nameEn": "KaiSa"
+        },
+        {
+          "apiName": "DA_Karthus19",
+          "name": "카서스",
+          "displayName": "카서스",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Karthus_1794577487-karthus.jpg",
+          "cost": 2,
+          "traits": [
+            "비전 마법사",
+            "펜타킬"
+          ],
+          "nameEn": "Karthus"
+        },
+        {
+          "apiName": "DA_Katarina19",
+          "name": "카타리나",
+          "displayName": "카타리나",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Katarina_1794577491-katarina.jpg",
+          "cost": 1,
+          "traits": [
+            "클래식",
+            "학살자"
+          ],
+          "nameEn": "Katarina"
+        },
+        {
+          "apiName": "DA_Kayle19",
+          "name": "케일",
+          "displayName": "케일",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Kayle_1794577499-kayle.jpg",
+          "cost": 4,
+          "traits": [
+            "펜타킬",
+            "신속타격대"
+          ],
+          "nameEn": "Kayle"
+        },
+        {
+          "apiName": "DA_Kayn19",
+          "name": "케인",
+          "displayName": "케인",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Kayn_1794577508-kayn.jpg",
+          "cost": 1,
+          "traits": [
+            "HEARTSTEEL",
+            "학살자"
+          ],
+          "nameEn": "Kayn"
+        },
+        {
+          "apiName": "DA_Kennen19",
+          "name": "케넨",
+          "displayName": "케넨",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Kennen_1794577517-kennen.jpg",
+          "cost": 1,
+          "traits": [
+            "경호대",
+            "True Damage"
+          ],
+          "nameEn": "Kennen"
+        },
+        {
+          "apiName": "DA_Kobuko19",
+          "name": "코부코",
+          "displayName": "코부코",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Kobuko_1794577521-kobuko.jpg",
+          "cost": 1,
+          "traits": [
+            "프론트맨",
+            "하이퍼팝"
+          ],
+          "nameEn": "Kobuko"
+        },
+        {
+          "apiName": "DA_KSante19",
+          "name": "크산테",
+          "displayName": "크산테",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/KSante_1794577476-ksante.jpg",
+          "cost": 3,
+          "traits": [
+            "경호대",
+            "HEARTSTEEL"
+          ],
+          "nameEn": "KSante"
+        },
+        {
+          "apiName": "DA_LeeSin19",
+          "name": "리 신",
+          "displayName": "리 신",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/LeeSin_1794577530-leesin.jpg",
+          "cost": 5,
+          "traits": [
+            "고풍"
+          ],
+          "nameEn": "LeeSin"
+        },
+        {
+          "apiName": "DA_Leona19",
+          "name": "레오나",
+          "displayName": "레오나",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Leona_1794577535-leona.jpg",
+          "cost": 4,
+          "traits": [
+            "경호대",
+            "K/DA",
+            "매니저"
+          ],
+          "nameEn": "Leona"
+        },
+        {
+          "apiName": "DA_Lillia19",
+          "name": "릴리아",
+          "displayName": "릴리아",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Lillia_1794577542-lillia.jpg",
+          "cost": 1,
+          "traits": [
+            "경호대",
+            "K/DA"
+          ],
+          "nameEn": "Lillia"
+        },
+        {
+          "apiName": "DA_Locke19",
+          "name": "로크",
+          "displayName": "로크",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Locke_1794577548-locke.jpg",
+          "cost": 4,
+          "traits": [
+            "락",
+            "신속타격대"
+          ],
+          "nameEn": "Locke"
+        },
+        {
+          "apiName": "DA_Lucian19",
+          "name": "루시안",
+          "displayName": "루시안",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Lucian_1794577553-lucian.jpg",
+          "cost": 2,
+          "traits": [
+            "앙코르",
+            "스타 제조기",
+            "재즈"
+          ],
+          "nameEn": "Lucian"
+        },
+        {
+          "apiName": "DA_Lulu19",
+          "name": "룰루",
+          "displayName": "룰루",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Lulu_1794577564-lulu.jpg",
+          "cost": 2,
+          "traits": [
+            "안무가",
+            "하이퍼팝"
+          ],
+          "nameEn": "Lulu"
+        },
+        {
+          "apiName": "DA_Lux19",
+          "name": "럭스",
+          "displayName": "럭스",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Lux_1794577573-lux.jpg",
+          "cost": 2,
+          "traits": [
+            "Ionic Spark",
+            "신동"
+          ],
+          "nameEn": "Lux"
+        },
+        {
+          "apiName": "DA_Malzahar19",
+          "name": "말자하",
+          "displayName": "말자하",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Malzahar_1794577578-malzahar.jpg",
+          "cost": 3,
+          "traits": [
+            "작곡가",
+            "신동"
+          ],
+          "nameEn": "Malzahar"
+        },
+        {
+          "apiName": "DA_Mel19",
+          "name": "멜",
+          "displayName": "멜",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Mel_1794577581-mel.jpg",
+          "cost": 4,
+          "traits": [
+            "비전 마법사",
+            "R&B"
+          ],
+          "nameEn": "Mel"
+        },
+        {
+          "apiName": "DA_MissFortune19",
+          "name": "미스 포츈",
+          "displayName": "미스 포츈",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/MissFortune_1794577586-missfortune.jpg",
+          "cost": 5,
+          "traits": [
+            "8비트",
+            "스타 제조기"
+          ],
+          "nameEn": "MissFortune"
+        },
+        {
+          "apiName": "DA_Mordekaiser19",
+          "name": "모데카이저",
+          "displayName": "모데카이저",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Mordekaiser_1794577601-mordekaiser.jpg",
+          "cost": 5,
+          "traits": [
+            "펜타킬"
+          ],
+          "nameEn": "Mordekaiser"
+        },
+        {
+          "apiName": "DA_Nasus19",
+          "name": "나서스",
+          "displayName": "나서스",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Nasus_1794577611-nasus.jpg",
+          "cost": 2,
+          "traits": [
+            "경호대",
+            "클래식"
+          ],
+          "nameEn": "Nasus"
+        },
+        {
+          "apiName": "DA_Neeko19",
+          "name": "니코",
+          "displayName": "니코",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Neeko_1794577620-neeko.jpg",
+          "cost": 1,
+          "traits": [
+            "앙코르",
+            "K/DA",
+            "신동"
+          ],
+          "nameEn": "Neeko"
+        },
+        {
+          "apiName": "DA_Nidalee19",
+          "name": "니달리",
+          "displayName": "니달리",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Nidalee_1794577651-nidalee.jpg",
+          "cost": 5,
+          "traits": [
+            "안무가",
+            "마리아치"
+          ],
+          "nameEn": "Nidalee"
+        },
+        {
+          "apiName": "DA_Nunu19",
+          "name": "누누와 윌럼프",
+          "displayName": "누누와 윌럼프",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/NunuWillump_1794577655-nunuwillump.jpg",
+          "cost": 5,
+          "traits": [
+            "디스코",
+            "프론트맨"
+          ],
+          "nameEn": "NunuWillump"
+        },
+        {
+          "apiName": "TFT19_Bongos",
+          "name": "봉고",
+          "displayName": "봉고",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Oceansong19Maracas_1795578939-Maracas.jpg",
+          "cost": 0,
+          "traits": [],
+          "nameEn": "Oceansong19Bongos"
+        },
+        {
+          "apiName": "TFT19_Ukelele",
+          "name": "우쿨렐레",
+          "displayName": "우쿨렐레",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Oceansong19Bongos_1795578944-Ukelele.jpg",
+          "cost": 0,
+          "traits": [],
+          "nameEn": "Oceansong19Ukelele"
+        },
+        {
+          "apiName": "DA_Olaf19",
+          "name": "올라프",
+          "displayName": "올라프",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Olaf_1794577659-olaf.jpg",
+          "cost": 1,
+          "traits": [
+            "전쟁기계",
+            "펜타킬",
+            "락"
+          ],
+          "nameEn": "Olaf"
+        },
+        {
+          "apiName": "DA_Pyke19",
+          "name": "파이크",
+          "displayName": "파이크",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Pyke_1794577664-pyke.jpg",
+          "cost": 5,
+          "traits": [
+            "무법자",
+            "락"
+          ],
+          "nameEn": "Pyke"
+        },
+        {
+          "apiName": "DA_Qiyana19",
+          "name": "키아나",
+          "displayName": "키아나",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Qiyana_1794577668-qiyana.jpg",
+          "cost": 2,
+          "traits": [
+            "무법자",
+            "True Damage"
+          ],
+          "nameEn": "Qiyana"
+        },
+        {
+          "apiName": "DA_Rakan19",
+          "name": "라칸",
+          "displayName": "라칸",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Rakan_1794577674-rakan.jpg",
+          "cost": 7,
+          "traits": [
+            "보이 밴드",
+            "안무가"
+          ],
+          "nameEn": "Rakan"
+        },
+        {
+          "apiName": "DA_Rell19",
+          "name": "렐",
+          "displayName": "렐",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Rell_1794577680-rell.jpg",
+          "cost": 5,
+          "traits": [
+            "비트의 대가",
+            "R&B"
+          ],
+          "nameEn": "Rell"
+        },
+        {
+          "apiName": "DA_RenataGlasc19",
+          "name": "레나타 글라스크",
+          "displayName": "레나타 글라스크",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/RenataGlasc_1794577687-renata.jpg",
+          "cost": 2,
+          "traits": [
+            "안무가",
+            "클래식"
+          ],
+          "nameEn": "RenataGlasc"
+        },
+        {
+          "apiName": "DA_Renekton19",
+          "name": "레넥톤",
+          "displayName": "레넥톤",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Renekton_1794577693-renekton.jpg",
+          "cost": 2,
+          "traits": [
+            "비치 팝",
+            "프론트맨"
+          ],
+          "nameEn": "Renekton"
+        },
+        {
+          "apiName": "DA_Samira19",
+          "name": "사미라",
+          "displayName": "사미라",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Samira_1794577699-samira.jpg",
+          "cost": 2,
+          "traits": [
+            "클래식",
+            "무법자",
+            "재주꾼"
+          ],
+          "nameEn": "Samira"
+        },
+        {
+          "apiName": "DA_Senna19",
+          "name": "세나",
+          "displayName": "세나",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Senna_1794577711-senna.jpg",
+          "cost": 3,
+          "traits": [
+            "스타 제조기",
+            "True Damage"
+          ],
+          "nameEn": "Senna"
+        },
+        {
+          "apiName": "DA_Seraphine19_Indie",
+          "name": "세라핀",
+          "displayName": "세라핀",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Seraphine_1794577718-seraphine-f1.jpg",
+          "cost": 2,
+          "traits": [
+            "인디"
+          ],
+          "nameEn": "Seraphine"
+        },
+        {
+          "apiName": null,
+          "name": "세라핀 (라이징 스타)",
+          "displayName": "세라핀 (라이징 스타)",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/SeraphineRisingStar_1794578172-seraphine-f2.jpg",
+          "cost": 2,
+          "traits": [
+            "떠오르는 별"
+          ],
+          "nameEn": "SeraphineRisingStar"
+        },
+        {
+          "apiName": null,
+          "name": "세라핀 (슈퍼스타)",
+          "displayName": "세라핀 (슈퍼스타)",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/SeraphineSuperstar_1794578168-seraphine-f3.jpg",
+          "cost": 2,
+          "traits": [
+            "슈퍼스타"
+          ],
+          "nameEn": "SeraphineSuperstar"
+        },
+        {
+          "apiName": "DA_Sett19",
+          "name": "세트",
+          "displayName": "세트",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Sett_1794577738-sett.jpg",
+          "cost": 1,
+          "traits": [
+            "프론트맨",
+            "HEARTSTEEL"
+          ],
+          "nameEn": "Sett"
+        },
+        {
+          "apiName": "DA_Shyvana19",
+          "name": "쉬바나",
+          "displayName": "쉬바나",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Shyvana_1794577742-shyvana.jpg",
+          "cost": 4,
+          "traits": [
+            "프론트맨",
+            "Ionic Spark"
+          ],
+          "nameEn": "Shyvana"
+        },
+        {
+          "apiName": "DA_Smeech19",
+          "name": "스미치",
+          "displayName": "스미치",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Smeech_1794577747-smeech.jpg",
+          "cost": 7,
+          "traits": [
+            "재즈",
+            "학살자"
+          ],
+          "nameEn": "Smeech"
+        },
+        {
+          "apiName": "DA_Sona19",
+          "name": "소나",
+          "displayName": "소나",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Sona_1794577785-sona-heartsteel.jpg",
+          "cost": 7,
+          "traits": [
+            "콜라보",
+            "프로듀서"
+          ],
+          "nameEn": "Sona"
+        },
+        {
+          "apiName": "DA_Swain19",
+          "name": "스웨인",
+          "displayName": "스웨인",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Swain_1794577790-swain.jpg",
+          "cost": 3,
+          "traits": [
+            "비전 마법사",
+            "프론트맨",
+            "락"
+          ],
+          "nameEn": "Swain"
+        },
+        {
+          "apiName": "DA_Syndra19",
+          "name": "신드라",
+          "displayName": "신드라",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Syndra_1794577732-syndra.jpg",
+          "cost": 3,
+          "traits": [
+            "비치 팝",
+            "안무가"
+          ],
+          "nameEn": "Syndra"
+        },
+        {
+          "apiName": "DA_Taliyah19",
+          "name": "탈리야",
+          "displayName": "탈리야",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Taliyah_1794577798-taliyah.jpg",
+          "cost": 5,
+          "traits": [
+            "비치 팝",
+            "앙코르"
+          ],
+          "nameEn": "Taliyah"
+        },
+        {
+          "apiName": "DA_Taric19",
+          "name": "타릭",
+          "displayName": "타릭",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Taric_1794577803-taric.jpg",
+          "cost": 1,
+          "traits": [
+            "비치 팝",
+            "전쟁기계"
+          ],
+          "nameEn": "Taric"
+        },
+        {
+          "apiName": "DA_Teemo19",
+          "name": "티모",
+          "displayName": "티모",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Teemo_1794577808-teemo.jpg",
+          "cost": 5,
+          "traits": [
+            "바람잡이",
+            "하이퍼팝"
+          ],
+          "nameEn": "Teemo"
+        },
+        {
+          "apiName": "DA_Thresh19",
+          "name": "쓰레쉬",
+          "displayName": "쓰레쉬",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Thresh_1794577812-thresh.jpg",
+          "cost": 4,
+          "traits": [
+            "클래식",
+            "프론트맨"
+          ],
+          "nameEn": "Thresh"
+        },
+        {
+          "apiName": "DA_Tibbers19",
+          "name": "티버",
+          "displayName": "티버",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Tibbers_1794577819-tibbers.jpg",
+          "cost": 3,
+          "traits": [
+            "경호대",
+            "Ionic Spark"
+          ],
+          "nameEn": "Tibbers"
+        },
+        {
+          "apiName": "DA_Tristana19",
+          "name": "트리스타나",
+          "displayName": "트리스타나",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Tristana_1794577828-tristana.jpg",
+          "cost": 2,
+          "traits": [
+            "스타 제조기",
+            "하이퍼팝"
+          ],
+          "nameEn": "Tristana"
+        },
+        {
+          "apiName": "DA_TwistedFate19",
+          "name": "트위스티드 페이트",
+          "displayName": "트위스티드 페이트",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/TwistedFate_1794577833-twistedfate.jpg",
+          "cost": 5,
+          "traits": [
+            "탱고",
+            "재주꾼"
+          ],
+          "nameEn": "TwistedFate"
+        },
+        {
+          "apiName": "DA_Varus19",
+          "name": "바루스",
+          "displayName": "바루스",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Varus_1794577842-varus.jpg",
+          "cost": 1,
+          "traits": [
+            "앙코르",
+            "락"
+          ],
+          "nameEn": "Varus"
+        },
+        {
+          "apiName": "DA_Vayne19",
+          "name": "베인",
+          "displayName": "베인",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Vayne_1794577846-vayne.jpg",
+          "cost": 4,
+          "traits": [
+            "락",
+            "재주꾼"
+          ],
+          "nameEn": "Vayne"
+        },
+        {
+          "apiName": "DA_Vi19",
+          "name": "바이",
+          "displayName": "바이",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Vi_1794577853-vi.jpg",
+          "cost": 5,
+          "traits": [
+            "EDM",
+            "전쟁기계"
+          ],
+          "nameEn": "Vi"
+        },
+        {
+          "apiName": "DA_Viego19",
+          "name": "비에고",
+          "displayName": "비에고",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Viego_1794577867-viego.jpg",
+          "cost": 3,
+          "traits": [
+            "안무가",
+            "펜타킬",
+            "학살자"
+          ],
+          "nameEn": "Viego"
+        },
+        {
+          "apiName": "DA_Vladimir19",
+          "name": "블라디미르",
+          "displayName": "블라디미르",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Vladimir_1794577873-vladimir.jpg",
+          "cost": 5,
+          "traits": [
+            "비전 마법사",
+            "클래식"
+          ],
+          "nameEn": "Vladimir"
+        },
+        {
+          "apiName": "DA_Wukong19",
+          "name": "오공",
+          "displayName": "오공",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Wukong_1794577885-wukong.jpg",
+          "cost": 4,
+          "traits": [
+            "고풍"
+          ],
+          "nameEn": "Wukong"
+        },
+        {
+          "apiName": "DA_Xayah19",
+          "name": "자야",
+          "displayName": "자야",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Xayah_1794577893-xayah.jpg",
+          "cost": 4,
+          "traits": [
+            "고풍",
+            "스타 제조기"
+          ],
+          "nameEn": "Xayah"
+        },
+        {
+          "apiName": "DA_Yasuo19",
+          "name": "야스오",
+          "displayName": "야스오",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Yasuo_1794577899-yasuo.jpg",
+          "cost": 4,
+          "traits": [
+            "학살자",
+            "True Damage"
+          ],
+          "nameEn": "Yasuo"
+        },
+        {
+          "apiName": "DA_Yone19",
+          "name": "요네",
+          "displayName": "요네",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Yone_1794577909-yone.jpg",
+          "cost": 4,
+          "traits": [
+            "HEARTSTEEL",
+            "학살자"
+          ],
+          "nameEn": "Yone"
+        },
+        {
+          "apiName": "DA_Yorick19",
+          "name": "요릭",
+          "displayName": "요릭",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Yorick_1794577913-yorick.jpg",
+          "cost": 4,
+          "traits": [
+            "전쟁기계",
+            "펜타킬"
+          ],
+          "nameEn": "Yorick"
+        },
+        {
+          "apiName": "DA_Yunara19",
+          "name": "유나라",
+          "displayName": "유나라",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Yunara_1794577939-yunara.jpg",
+          "cost": 1,
+          "traits": [
+            "Ionic Spark",
+            "신속타격대"
+          ],
+          "nameEn": "Yunara"
+        },
+        {
+          "apiName": "DA_Yuumi19",
+          "name": "유미",
+          "displayName": "유미",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Yuumi_1794577943-yuumi.jpg",
+          "cost": 4,
+          "traits": [
+            "앙코르",
+            "일류 비트"
+          ],
+          "nameEn": "Yuumi"
+        },
+        {
+          "apiName": "DA_Zac19",
+          "name": "자크",
+          "displayName": "자크",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Zac_1794577947-zac.jpg",
+          "cost": 4,
+          "traits": [
+            "비치 팝",
+            "전쟁기계"
+          ],
+          "nameEn": "Zac"
+        },
+        {
+          "apiName": "DA_Zeri19",
+          "name": "제리",
+          "displayName": "제리",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Zeri_1794577951-zeri.jpg",
+          "cost": 5,
+          "traits": [
+            "고스족",
+            "신속타격대"
+          ],
+          "nameEn": "Zeri"
+        },
+        {
+          "apiName": "DA_Ziggs19",
+          "name": "직스",
+          "displayName": "직스",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Ziggs_1794577956-ziggs.jpg",
+          "cost": 1,
+          "traits": [
+            "비전 마법사",
+            "하이퍼팝",
+            "신속타격대"
+          ],
+          "nameEn": "Ziggs"
+        },
+        {
+          "apiName": "DA_Zoe19",
+          "name": "조이",
+          "displayName": "조이",
+          "icon": "https://cdn.lolchess.gg/upload/images/champions/Zoe_1794577959-zoe.jpg",
+          "cost": 1,
+          "traits": [
+            "비전 마법사",
+            "비치 팝"
+          ],
+          "nameEn": "Zoe"
+        }
+      ]
+    }
+  ],
+  "sets": {
+    "19": {
+      "name": "Set19"
+    }
+  },
+  "_source": {
+    "note": "One-time local fallback for Set 19 units/items. Official raw.communitydragon.org/{latest,pbe}/cdragon/tft/ko_kr.json did not contain TFTSet19 as of 2026-12-01. Data copied from LoLCHESS builder/meta refs (v19.1 PBE). Not for live scraping.",
+    "date_kst": "2026-12-01"
+  }
+}

@@ -20,13 +20,15 @@ const referenceUnitAssets = {
   DA_Brambleback18: "tft18_brambleback/skins/base/images/t_18_brambleback_teamplannersplash.png",
   DA_Sentinel18: "tft18_sentinel/skins/base/images/t_18_sentinel_teamplannersplash.png",
 };
-const iconUrl = (icon, unitId) => icon?.startsWith("assets/")
-  ? `https://raw.communitydragon.org/latest/game/${icon.toLowerCase().replace(/\.tex$/, ".png")}`
-  : referenceUnitAssets[unitId]
-    ? `https://opgg-web-production.up.railway.app/img/cdragon/game/assets/characters/${referenceUnitAssets[unitId]}`
-    : referenceUnitImages[unitId]
-    ? `https://c-tft-api.op.gg/img/set/18/tft-champion/tiles/${referenceUnitImages[unitId]}?image=q_auto:good,f_webp,w_92`
-    : "";
+const iconUrl = (icon, unitId) => icon?.startsWith("http://") || icon?.startsWith("https://")
+  ? icon
+  : icon?.startsWith("assets/")
+    ? `https://raw.communitydragon.org/latest/game/${icon.toLowerCase().replace(/\.tex$/, ".png")}`
+    : referenceUnitAssets[unitId]
+      ? `https://opgg-web-production.up.railway.app/img/cdragon/game/assets/characters/${referenceUnitAssets[unitId]}`
+      : referenceUnitImages[unitId]
+        ? `https://c-tft-api.op.gg/img/set/18/tft-champion/tiles/${referenceUnitImages[unitId]}?image=q_auto:good,f_webp,w_92`
+        : "";
 const renderDeckPreview = (deck, units, items, assignmentSnapshot) => <span className="deck-preview" aria-label="최종 덱 구성">
   <span className="deck-units">{[...(deck.unit_ids || [])].sort((a, b) => { const unitA = units.find((unit) => unit.unit_id === a); const unitB = units.find((unit) => unit.unit_id === b); return (unitA?.cost ?? Infinity) - (unitB?.cost ?? Infinity) || (unitA?.name_ko || a).localeCompare(unitB?.name_ko || b, "ko"); }).map((id) => { const unit = units.find((u) => u.unit_id === id); const snapshot = assignmentSnapshot[deck.cluster_id?.replace(/^lolchess-/, "")]; const assignments = deck.items_by_unit && Object.keys(deck.items_by_unit).length ? deck.items_by_unit : snapshot; const equipped = assignments?.[id] || []; return <span className={`deck-unit cost-${unit?.cost || 1}`} key={id} title={unit?.name_ko || id}>{(unit?.icon || referenceUnitImages[id]) && <img src={iconUrl(unit.icon, id)} alt="" loading="lazy" onError={(e) => { e.currentTarget.hidden = true; }} />}<span className="deck-unit-name">{unit?.name_ko || id}</span>{equipped.length > 0 && <span className="equipped-items" aria-label={`${unit?.name_ko || id} 장착 아이템`}>{equipped.map((name, index) => { const item = items.find((entry) => entry.name_ko === name); return <span className={item?.icon ? "equipped-item" : "equipped-item item-name-fallback"} key={`${name}-${index}`} title={name} aria-label={name}>{item?.icon ? <img src={iconUrl(item.icon)} alt="" loading="lazy" onError={(e) => { e.currentTarget.hidden = true; }} /> : name}</span>; })}</span>}</span>; })}</span>
 </span>;
@@ -73,7 +75,7 @@ function App() {
 
   const traits = useMemo(() => [...new Set(units.flatMap((unit) => JSON.parse(unit.traits_json || "[]")))].sort((a, b) => a.localeCompare(b, "ko")), [units]);
   const filtered = useMemo(
-    () => units.filter((unit) => unit.cost >= 1 && unit.cost <= 5)
+    () => units.filter((unit) => unit.cost >= 1 && unit.cost <= 7)
       .filter((unit) => (unit.name_ko || unit.name_en).toLowerCase().includes(query.toLowerCase()))
       .filter((unit) => !costFilter || unit.cost === costFilter)
       .filter((unit) => !traitFilter || JSON.parse(unit.traits_json || "[]").includes(traitFilter))
