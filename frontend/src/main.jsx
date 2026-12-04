@@ -162,7 +162,7 @@ function App() {
     {meta.reference_comp_n && <p>{meta.reference_source || "저장된"} 덱 {meta.reference_comp_n}개 · {meta.reference_updated_at?.slice(0, 10)} 저장</p>}
     {page === "unitDecks" ? <>
     <section className="panel">
-      <h2>보유 유닛 <small>({selected.length}/10 · 1개 이상 필요)</small></h2>
+      <div className="selection-heading"><h2>보유 유닛 <small>({selected.length}/10 · 1개 이상 필요)</small></h2><button className="reset-search-button" onClick={() => { setSelected([]); setStars({}); setQuery(""); setCostFilter(0); setTraitFilter(""); }}>검색 초기화</button></div>
       <div className="selected">{selected.map((id) => <span className="unit-input" key={id}><button onClick={() => { setSelected(selected.filter((x) => x !== id)); setStars(({ [id]: _, ...rest }) => rest); }}>{units.find((u) => u.unit_id === id)?.name_ko || id} ×</button><button className="star" onClick={() => setStars({ ...stars, [id]: (stars[id] || 1) % 3 + 1 })}>{stars[id] || 1}★</button></span>)}</div>
       <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="유닛 검색" />
       <div className="unit-filters" aria-label="챔피언 필터">

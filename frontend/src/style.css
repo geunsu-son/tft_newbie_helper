@@ -19,6 +19,10 @@ button { cursor: pointer; border: 0; border-radius: 8px; padding: 9px 12px; marg
 button:hover { background: #526da5; }
 .primary { background: #687ff0; font-weight: 700; margin: 16px 0 0; width: 100%; padding: 12px; }
 .selected button { background: #8068d9; }
+.selection-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.selection-heading h2 { margin-bottom: 16px; }
+.reset-search-button { flex: 0 0 auto; margin: 0 0 16px; background: #263957; border: 1px solid #53668e; }
+.reset-search-button:hover { background: #354d75; }
 .unit-input { display: inline-flex; align-items: center; margin: 2px; }
 .unit-input button { margin: 0; border-radius: 8px 0 0 8px; }
 .unit-input .star { border-left: 1px solid #a895ed; border-radius: 0 8px 8px 0; background: #5e4ca6; }
