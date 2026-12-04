@@ -70,7 +70,7 @@ def import_snapshot(path: str | Path = "data/lolchess_snapshot.tsv") -> int:
             db.execute(
                 "INSERT INTO reference_comps VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)",
                 (comp_id, name, json.dumps(unit_ids), json.dumps(item_ids), None,
-                 None, None, None, source_url, "19.1", "글로벌", "추천 메타", updated_at),
+                 None, None, None, source_url, "19.1b", "글로벌", "추천 메타", updated_at),
             )
             for unit_id, names in items_by_unit.items():
                 db.execute(
